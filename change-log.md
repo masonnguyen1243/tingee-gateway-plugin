@@ -18,6 +18,15 @@
 
 -->
 
+### 2026-12-04 — [Task T9.4–T9.7] Đánh dấu hoàn thành Giai đoạn 9
+
+- **Loại**: [Tài liệu] [Đóng gói]
+- **Mô tả**: Cường xác nhận đã tự làm xong các việc thủ công còn lại của Giai đoạn 9: T9.4 (assets WP.org), T9.5 (submit plugin), T9.6 (commit SVN `trunk` + tag version), T9.7 (submit bản dịch Tiếng Việt). Đánh dấu `[x]` cho 4 task này trong `implementation-plan.md`. Không có thay đổi code.
+- **File thay đổi**: `implementation-plan.md`, `change-log.md`
+- **Trạng thái DoD**: Đạt theo xác nhận của Cường (Claude không tự kiểm tra trên WordPress.org).
+
+---
+
 ### 2026-06-20 — [Fix lỗi i18n] Đổi tên file bản dịch để khớp Text Domain
 
 - **Loại**: [Fix lỗi]
