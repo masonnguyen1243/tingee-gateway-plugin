@@ -96,7 +96,7 @@ Chỉ bao gồm những field thực sự cần thiết theo API Tingee:
 - Mask secret trong log.
 
 ### F8. Quốc tế hóa & gỡ cài đặt
-- Toàn bộ chuỗi dịch được (text domain `tingee-gateway`), kèm bản dịch Tiếng Việt.
+- Toàn bộ chuỗi dịch được (text domain `heno-tingee-gateway-for-woocommerce`), kèm bản dịch Tiếng Việt.
 - `uninstall.php` dọn option khi gỡ (tùy chọn giữ lại để không mất cấu hình).
 
 ---
