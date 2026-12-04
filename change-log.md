@@ -1,7 +1,7 @@
 # change-log.md — Tingee Gateway
 
 > Ghi lại MỌI thay đổi sau mỗi lần triển khai.
-> Claude PHẢI cập nhật file này ngay sau khi hoàn thành một task (xem CLAUDE.md mục 1, quy tắc 2).
+> Claude PHẢI cập nhật file này ngay sau khi hoàn thành một task (xem `AGENTS.md`, mục Policy).
 >
 > Cách dùng:
 > - Mỗi lần làm → thêm một mục mới ở ĐẦU danh sách (mới nhất lên trên).
@@ -17,6 +17,22 @@
 <!-- MẪU — copy khối này cho mỗi lần làm, điền vào, để lên trên cùng:
 
 -->
+
+### 2026-12-04 — [BMad] Thiết lập BMad, tạo `project-context.md` và chuyển hướng dẫn sang `AGENTS.md`
+
+- **Loại**: [Tài liệu]
+- **Mô tả**:
+  - Thiết lập BMad 7.2.0 cho dự án (thư mục `_bmad/`, cấu hình mặc định).
+  - Tạo `project-context.md`: ảnh chụp kiến trúc, dữ liệu, conventions, chức năng hiện có và 10 điểm lệch giữa tài liệu và code (chưa sửa điểm nào trong code).
+  - Chuyển toàn bộ quy tắc từ `CLAUDE.md` sang khối được quản lý trong `AGENTS.md`; `CLAUDE.md` chỉ còn dòng import `@AGENTS.md`.
+  - Sửa hai thông tin sai so với code: text domain (`heno-tingee-gateway-for-woocommerce`) và mô tả `Tingee_Settings` (class rỗng).
+  - Cường duyệt xoá: cây thư mục, cảnh báo nhãn hiệu (không còn cần), dòng "đọc file này trước".
+  - Từ nay việc mới lấy từ ticket BMad trong `_bmad-output/`; `implementation-plan.md` giữ làm lịch sử.
+  - Sửa text domain trong `product-spec.md` mục F8 cho khớp code.
+- **File thay đổi**: `AGENTS.md` (mới), `project-context.md` (mới), `CLAUDE.md`, `product-spec.md`, `change-log.md`
+- **Trạng thái DoD**: Không có thay đổi code plugin. Chưa commit.
+
+---
 
 ### 2026-12-04 — [Task T9.4–T9.7] Đánh dấu hoàn thành Giai đoạn 9
 
